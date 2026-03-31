@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Mutual Non-Disclosure Agreement",
+    "description": "Standard mutual NDA allowing each party to share confidential information for a defined purpose, with reciprocal protections.",
+    "filename": "templates/Mutual-NDA.md"
+  },
+  {
+    "name": "Mutual NDA Cover Page",
+    "description": "Cover page template to accompany the Mutual NDA Standard Terms, capturing parties, purpose, term, and governing law.",
+    "filename": "templates/Mutual-NDA-coverpage.md"
+  },
+  {
+    "name": "Cloud Service Agreement",
+    "description": "Standard agreement for cloud-based SaaS products covering access, restrictions, privacy, payment, liability, and indemnification.",
+    "filename": "templates/CSA.md"
+  },
+  {
+    "name": "Design Partner Agreement",
+    "description": "Agreement for early-access design partners to test and provide feedback on a product in exchange for access during a defined program.",
+    "filename": "templates/design-partner-agreement.md"
+  },
+  {
+    "name": "Service Level Agreement",
+    "description": "SLA defining uptime targets, response time commitments, service credits, and remedies for cloud service providers.",
+    "filename": "templates/sla.md"
+  },
+  {
+    "name": "Professional Services Agreement",
+    "description": "Agreement for professional services engagements including SOWs, deliverables, IP ownership, payment, and indemnification.",
+    "filename": "templates/psa.md"
+  },
+  {
+    "name": "Data Processing Agreement",
+    "description": "GDPR-compliant DPA governing how a service provider processes personal data on behalf of a customer, including SCCs and UK Addendum.",
+    "filename": "templates/DPA.md"
+  },
+  {
+    "name": "Partnership Agreement",
+    "description": "Standard agreement for business partnerships covering obligations, trademark licensing, payment, confidentiality, and indemnification.",
+    "filename": "templates/Partnership-Agreement.md"
+  },
+  {
+    "name": "Software License Agreement",
+    "description": "Agreement for on-premise or self-hosted software licensing covering installation rights, restrictions, updates, payment, and warranties.",
+    "filename": "templates/Software-License-Agreement.md"
+  },
+  {
+    "name": "Pilot Agreement",
+    "description": "Short-term evaluation agreement granting a customer limited access to a product for testing and assessment purposes.",
+    "filename": "templates/Pilot-Agreement.md"
+  },
+  {
+    "name": "Business Associate Agreement",
+    "description": "HIPAA-compliant BAA governing the handling of protected health information (PHI) by a service provider on behalf of a covered entity.",
+    "filename": "templates/BAA.md"
+  },
+  {
+    "name": "AI Addendum",
+    "description": "Addendum to a base agreement covering AI-specific terms including model training restrictions, input/output ownership, and AI disclaimers.",
+    "filename": "templates/AI-Addendum.md"
+  }
+]
