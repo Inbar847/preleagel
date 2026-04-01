@@ -1,0 +1,411 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --blue: #1a56db;
+  --blue-light: #eff6ff;
+  --gray-100: #f9fafb;
+  --gray-200: #f3f4f6;
+  --gray-300: #e5e7eb;
+  --gray-500: #6b7280;
+  --gray-700: #374151;
+  --gray-900: #111827;
+  --radius: 6px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--gray-200);
+  color: var(--gray-900);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ── Layout ── */
+.app-header {
+  background: #fff;
+  border-bottom: 1px solid var(--gray-300);
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-header h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.app-header .subtitle {
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-top: 1px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 0;
+  min-height: calc(100vh - 57px);
+}
+
+/* ── Form Panel ── */
+.form-panel {
+  background: #fff;
+  border-right: 1px solid var(--gray-300);
+  overflow-y: auto;
+  height: calc(100vh - 57px);
+  position: sticky;
+  top: 57px;
+}
+
+.form-panel-inner {
+  padding: 20px;
+}
+
+.form-section {
+  margin-bottom: 24px;
+}
+
+.form-section h2 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gray-500);
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--gray-300);
+}
+
+.field {
+  margin-bottom: 12px;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gray-700);
+  margin-bottom: 4px;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--gray-900);
+  background: #fff;
+  transition: border-color 0.15s;
+  font-family: inherit;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(26,86,219,0.1);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+  width: auto;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.radio-option span {
+  font-size: 13px;
+  color: var(--gray-700);
+}
+
+.radio-sub-input {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.radio-sub-input input {
+  width: 60px !important;
+  text-align: center;
+}
+
+.radio-sub-input span {
+  font-size: 13px;
+  color: var(--gray-500);
+}
+
+/* ── Buttons ── */
+.btn-download {
+  background: var(--blue);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.15s;
+}
+
+.btn-download:hover {
+  background: #1747c2;
+}
+
+/* ── Preview Panel ── */
+.preview-panel {
+  padding: 32px;
+  overflow-y: auto;
+}
+
+.preview-card {
+  background: #fff;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+}
+
+/* ── NDA Document ── */
+.nda-doc {
+  padding: 60px 72px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #000;
+}
+
+.nda-doc h1 {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.nda-doc .nda-subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+.nda-doc h2 {
+  font-size: 15px;
+  font-weight: bold;
+  margin: 28px 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.nda-doc h3 {
+  font-size: 13px;
+  font-weight: bold;
+  margin: 20px 0 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #333;
+}
+
+.nda-doc .field-label {
+  font-size: 11px;
+  color: #777;
+  font-style: italic;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.nda-doc .field-value {
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-radius: 3px;
+  padding: 2px 6px;
+  display: inline-block;
+}
+
+.nda-doc .field-value.empty {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #dc2626;
+  font-style: italic;
+}
+
+.nda-doc p {
+  margin-bottom: 12px;
+}
+
+.nda-doc .using-section {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  font-size: 13px;
+}
+
+.nda-doc .cover-fields {
+  margin-bottom: 32px;
+}
+
+.nda-doc .cover-field-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nda-doc .cover-field-row:last-child {
+  border-bottom: none;
+}
+
+.nda-doc .cover-field-label {
+  font-weight: bold;
+  font-size: 13px;
+  min-width: 180px;
+  padding-top: 2px;
+}
+
+.nda-doc .cover-field-content {
+  flex: 1;
+  font-size: 13px;
+}
+
+.nda-doc .signature-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+  font-size: 13px;
+}
+
+.nda-doc .signature-table th {
+  background: #f3f4f6;
+  padding: 8px 12px;
+  text-align: left;
+  border: 1px solid #d1d5db;
+  font-weight: 600;
+}
+
+.nda-doc .signature-table td {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  vertical-align: top;
+}
+
+.nda-doc .signature-table .sig-label {
+  font-size: 11px;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.nda-doc .standard-terms {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 2px solid #000;
+}
+
+.nda-doc .standard-terms h2 {
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.nda-doc ol {
+  padding-left: 20px;
+}
+
+.nda-doc ol li {
+  margin-bottom: 12px;
+}
+
+.nda-doc .footer-note {
+  margin-top: 32px;
+  font-size: 11px;
+  color: #777;
+  text-align: center;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 12px;
+}
+
+/* ── Print styles ── */
+@media print {
+  .form-panel,
+  .app-header {
+    display: none !important;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .preview-panel {
+    padding: 0;
+  }
+
+  .preview-card {
+    box-shadow: none;
+    border-radius: 0;
+    max-width: 100%;
+  }
+
+  .nda-doc {
+    padding: 20mm 25mm;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .nda-doc .field-value {
+    background: none;
+    border: none;
+    padding: 0;
+  }
+
+  .nda-doc .field-value.empty {
+    background: none;
+    border: none;
+    color: #000;
+    text-decoration: underline;
+  }
+}
